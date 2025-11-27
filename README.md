@@ -1,16 +1,38 @@
-# React + Vite
+# React Context App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Простий навчальний застосунок, створений для демонстрації використання React Context у багаторівневій структурі компонентів.
+Проєкт показує, як передавати глобальні дані (список користувачів) без необхідності пропсів.
 
-Currently, two official plugins are available:
+## 🚀 Функціональність
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Глобальний контекст з даними про користувачів
+Відображення списку користувачів у компоненті першого рівня
+Використання контексту в компоненті другого рівня для підтвердження передачі даних
+Базова стилізація (картки користувачів, тіні, відступи)
 
-## React Compiler
+## 🛠️ Технології
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+React
+Vite
+React Context API
+CSS (базова стилізація)
 
-## Expanding the ESLint configuration
+## 🌍 Демо-версія
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Демо доступне за посиланням:
+
+## 📦 Встановлення та запуск
+
+1. Клонуйте репозиторій:
+git clone 
+
+2. Перейдіть у каталог проєкту:
+cd my-context-app
+
+3. Встановіть залежності:
+npm install
+
+4. Запустіть застосунок:
+npm run dev
+
+5. Відкрийте у браузері
